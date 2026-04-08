@@ -1,5 +1,5 @@
 import type {CollisionBoxArray} from '../data/array_types.g';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import type {Anchor} from './anchor';
 import {type SymbolPadding} from '../style/style_layer/symbol_style_layer';
 import {applyTextFit} from './shaping';

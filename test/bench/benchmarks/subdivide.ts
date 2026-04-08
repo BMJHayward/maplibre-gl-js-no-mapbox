@@ -2,7 +2,7 @@ import {CanonicalTileID} from '../../../src/tile/tile_id';
 import Benchmark from '../lib/benchmark';
 import {EXTENT} from '../../../src/data/extent';
 import {subdividePolygon} from '../../../src/render/subdivision';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 
 export default class Subdivide extends Benchmark {
     tileID: CanonicalTileID;

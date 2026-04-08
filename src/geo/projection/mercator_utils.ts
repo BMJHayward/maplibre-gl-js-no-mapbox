@@ -2,7 +2,7 @@ import {mat4} from 'gl-matrix';
 import {EXTENT} from '../../data/extent';
 import {clamp, degreesToRadians, MAX_VALID_LATITUDE, zoomScale} from '../../util/util';
 import {MercatorCoordinate, mercatorXfromLng, mercatorYfromLat, mercatorZfromAltitude} from '../mercator_coordinate';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import type {UnwrappedTileIDType} from '../transform_helper';
 import type {LngLat} from '../lng_lat';
 

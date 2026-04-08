@@ -1,4 +1,4 @@
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 
 import {type DragMoveHandler, type DragPanResult, type DragRotateResult, type DragPitchResult, DragHandler, type DragRollResult} from './drag_handler';
 import {MouseMoveStateManager} from './drag_move_state_manager';

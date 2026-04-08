@@ -1,5 +1,5 @@
 import {describe, test, expect} from 'vitest';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {getAnchors, getCenterAnchor} from './get_anchors';
 import {type PositionedIcon, type Shaping} from './shaping';
 

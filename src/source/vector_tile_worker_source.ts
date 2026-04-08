@@ -1,5 +1,5 @@
 import Protobuf from 'pbf';
-import {VectorTile} from '@mapbox/vector-tile';
+import {VectorTile} from '@maplibre/vector-tile';
 import {type ExpiryData, getArrayBuffer} from '../util/ajax';
 import {WorkerTile} from './worker_tile';
 import {WorkerTileState, type ParsingState} from './worker_tile_state';

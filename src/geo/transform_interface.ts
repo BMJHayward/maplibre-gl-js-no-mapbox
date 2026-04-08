@@ -1,7 +1,7 @@
 import type {LngLat, LngLatLike} from './lng_lat';
 import type {LngLatBounds} from './lng_lat_bounds';
 import type {MercatorCoordinate} from './mercator_coordinate';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import type {mat4, mat2, vec3, vec4} from 'gl-matrix';
 import type {UnwrappedTileID, OverscaledTileID, CanonicalTileID} from '../tile/tile_id';
 import type {PaddingOptions} from './edge_insets';

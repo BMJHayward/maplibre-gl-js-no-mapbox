@@ -1,6 +1,6 @@
 import {loadGlyphRange} from '../style/load_glyph_range';
 
-import TinySDF from '@mapbox/tiny-sdf';
+import TinySDF from '@maplibre/tiny-sdf';
 import {codePointUsesLocalIdeographFontFamily} from '../util/unicode_properties.g';
 import {AlphaImage} from '../util/image';
 import {warnOnce} from '../util/util';

@@ -5,7 +5,7 @@ import {type Segment, SegmentVector} from '../segment';
 import {ProgramConfigurationSet} from '../program_configuration';
 import {TriangleIndexArray} from '../index_array_type';
 import {EXTENT} from '../extent';
-import {VectorTileFeature} from '@mapbox/vector-tile';
+import {VectorTileFeature} from '@maplibre/vector-tile';
 import {classifyRings} from '@maplibre/maplibre-gl-style-spec';
 const EARCUT_MAX_RINGS = 500;
 import {register} from '../../util/web_worker_transfer';
@@ -27,7 +27,7 @@ import type {FillExtrusionStyleLayer} from '../../style/style_layer/fill_extrusi
 import type {Context} from '../../webgl/context';
 import type {IndexBuffer} from '../../webgl/index_buffer';
 import type {VertexBuffer} from '../../webgl/vertex_buffer';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import type {FeatureStates} from '../../source/source_state';
 import type {ImagePosition} from '../../render/image_atlas';
 import {subdividePolygon, subdivideVertexLine} from '../../render/subdivision';

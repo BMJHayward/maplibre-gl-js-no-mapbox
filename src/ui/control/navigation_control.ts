@@ -1,4 +1,4 @@
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 
 import {DOM} from '../../util/dom';
 import {extend, getAngleDelta} from '../../util/util';

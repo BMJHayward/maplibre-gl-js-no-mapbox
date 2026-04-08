@@ -1,5 +1,5 @@
 import {interpolates} from '@maplibre/maplibre-gl-style-spec';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {clamp, type Complete, type RequireAtLeastOne} from '../util/util';
 
 /**

@@ -11,7 +11,7 @@ import {Evented, ErrorEvent} from '../util/evented';
 import {Layout, Transitionable, type Transitioning, type Properties, PossiblyEvaluated, PossiblyEvaluatedPropertyValue, TRANSITION_SUFFIX} from './properties';
 
 import type {Bucket, BucketParameters} from '../data/bucket';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import type {
     FeatureFilter,
     FeatureState,

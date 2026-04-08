@@ -3,7 +3,7 @@ import {CircleStyleLayer} from './circle_style_layer';
 import {type LayerSpecification} from '@maplibre/maplibre-gl-style-spec';
 import {type EvaluationParameters} from '../evaluation_parameters';
 import {type CanonicalTileID, UnwrappedTileID} from '../../tile/tile_id';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {GlobeTransform} from '../../geo/projection/globe_transform';
 import {MercatorTransform} from '../../geo/projection/mercator_transform';
 import type {VectorTileFeatureLike} from '@maplibre/vt-pbf';

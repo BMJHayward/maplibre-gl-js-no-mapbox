@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import Protobuf from 'pbf';
-import {VectorTile} from '@mapbox/vector-tile';
+import {VectorTile} from '@maplibre/vector-tile';
 import {OverscaledTileID} from '../../../src/tile/tile_id';
 import {FeatureIndex} from '../../../src/data/feature_index';
 import type {IndexedFeature, PopulateParameters} from '../../../src/data/bucket';

@@ -1,5 +1,5 @@
 import {describe, expect, test} from 'vitest';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {EXTENT} from '../data/extent';
 import {scanlineTriangulateVertexRing, subdividePolygon, subdivideVertexLine} from './subdivision';
 import {CanonicalTileID} from '../tile/tile_id';

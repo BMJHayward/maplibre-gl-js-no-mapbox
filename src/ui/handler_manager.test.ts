@@ -1,5 +1,5 @@
 import {afterEach, beforeEach, describe, expect, it, vi} from 'vitest';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 
 import type {HandlerManager, MapControlsScenarioOptions, EventInProgress, EventsInProgress} from './handler_manager';
 import type {Map} from './map';

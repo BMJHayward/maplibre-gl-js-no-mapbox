@@ -6,7 +6,7 @@ import {SegmentVector} from '../segment';
 import {ProgramConfigurationSet} from '../program_configuration';
 import {TriangleIndexArray} from '../array_types.g';
 import {EXTENT} from '../extent';
-import {VectorTileFeature} from '@mapbox/vector-tile';
+import {VectorTileFeature} from '@maplibre/vector-tile';
 import {register} from '../../util/web_worker_transfer';
 import {hasPattern, addPatternDependencies} from './pattern_bucket_features';
 import {loadGeometry} from '../load_geometry';
@@ -23,7 +23,7 @@ import type {
     PopulateParameters
 } from '../bucket';
 import type {LineStyleLayer} from '../../style/style_layer/line_style_layer';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import type {Segment} from '../segment';
 import type {RGBAImage} from '../../util/image';
 import type {Context} from '../../webgl/context';

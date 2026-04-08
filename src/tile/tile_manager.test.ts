@@ -5,7 +5,7 @@ import {addSourceType, type Source} from '../source/source';
 import {FadingDirections, FadingRoles, Tile} from './tile';
 import {CanonicalTileID, OverscaledTileID} from './tile_id';
 import {LngLat} from '../geo/lng_lat';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {ErrorEvent, Event, Evented} from '../util/evented';
 import {extend} from '../util/util';
 import {type Dispatcher} from '../util/dispatcher';

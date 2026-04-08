@@ -1,6 +1,6 @@
-import {getTileBBox} from '@mapbox/whoots-js';
+import {getTileBBox} from '@maplibre/whoots-js';
 import {EXTENT} from '../data/extent';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {MercatorCoordinate} from '../geo/mercator_coordinate';
 import {register} from '../util/web_worker_transfer';
 import {type mat4} from 'gl-matrix';

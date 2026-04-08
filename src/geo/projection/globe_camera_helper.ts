@@ -1,7 +1,7 @@
 import {MercatorCameraHelper} from './mercator_camera_helper';
 import {VerticalPerspectiveCameraHelper} from './vertical_perspective_camera_helper';
 
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import type {CameraForBoxAndBearingHandlerResult, EaseToHandlerResult, EaseToHandlerOptions, FlyToHandlerResult, FlyToHandlerOptions, ICameraHelper, MapControlsDeltas} from './camera_helper';
 import type {LngLat, LngLatLike} from '../lng_lat';
 import type {IReadonlyTransform, ITransform} from '../transform_interface';

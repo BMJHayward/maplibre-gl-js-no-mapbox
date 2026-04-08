@@ -1,4 +1,4 @@
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import {StyleLayer, type QueryIntersectsFeatureParams} from '../style_layer';
 
 import {CircleBucket} from '../../data/bucket/circle_bucket';

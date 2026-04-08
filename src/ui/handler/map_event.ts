@@ -1,7 +1,7 @@
 import {MapMouseEvent, MapTouchEvent, MapWheelEvent} from '../events';
 import {type Handler} from '../handler_manager';
 import type {Map} from '../map';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 
 export class MapEventHandler implements Handler {
 

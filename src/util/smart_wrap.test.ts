@@ -1,5 +1,5 @@
 import {describe, test, expect} from 'vitest';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {LngLat} from '../geo/lng_lat';
 import {smartWrap} from './smart_wrap';
 import {MercatorTransform} from '../geo/projection/mercator_transform';

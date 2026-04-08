@@ -1,5 +1,5 @@
 import Protobuf from 'pbf';
-import {VectorTile} from '@mapbox/vector-tile';
+import {VectorTile} from '@maplibre/vector-tile';
 
 import {derefLayers} from '@maplibre/maplibre-gl-style-spec';
 import {Style} from '../../../src/style/style';

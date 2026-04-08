@@ -1,5 +1,5 @@
 import {describe, beforeEach, afterEach, test, expect, vi} from 'vitest';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {mat4} from 'gl-matrix';
 import {Terrain} from './terrain';
 import {Context} from '../webgl/context';

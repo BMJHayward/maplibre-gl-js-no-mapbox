@@ -17,7 +17,7 @@ import {SymbolLayoutArray,
     TextAnchorOffsetArray
 } from '../array_types.g';
 
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {SegmentVector} from '../segment';
 import {ProgramConfigurationSet} from '../program_configuration';
 import {TriangleIndexArray, LineIndexArray} from '../array_types.g';
@@ -27,7 +27,7 @@ import {allowsVerticalWritingMode, stringContainsRTLText} from '../../util/scrip
 import {WritingMode} from '../../symbol/shaping';
 import {loadGeometry} from '../load_geometry';
 import {toEvaluationFeature} from '../evaluation_feature';
-import {VectorTileFeature} from '@mapbox/vector-tile';
+import {VectorTileFeature} from '@maplibre/vector-tile';
 import {verticalizedCharacterMap} from '../../util/verticalize_punctuation';
 import {type Anchor} from '../../symbol/anchor';
 import {getSizeData, MAX_PACKED_SIZE} from '../../symbol/symbol_size';

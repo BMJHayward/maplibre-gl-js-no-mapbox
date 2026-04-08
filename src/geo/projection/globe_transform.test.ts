@@ -1,6 +1,6 @@
 import {describe, expect, test} from 'vitest';
 import {EXTENT} from '../../data/extent';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {LngLat} from '../lng_lat';
 import {GlobeTransform} from './globe_transform';
 import {CanonicalTileID, OverscaledTileID, UnwrappedTileID} from '../../tile/tile_id';

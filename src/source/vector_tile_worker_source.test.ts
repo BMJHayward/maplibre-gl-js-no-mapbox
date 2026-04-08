@@ -12,8 +12,8 @@ import {setPerformance, sleep} from '../util/test/util';
 import {ABORT_ERROR} from '../util/abort_error';
 import {SubdivisionGranularitySetting} from '../render/subdivision_granularity_settings';
 import {OverscaledTileID, CanonicalTileID} from '../tile/tile_id';
-import {VectorTile} from '@mapbox/vector-tile';
-import Point from '@mapbox/point-geometry';
+import {VectorTile} from '@maplibre/vector-tile';
+import Point from '@maplibre/point-geometry';
 
 describe('vector tile worker source', () => {
     const actor = {sendAsync: () => Promise.resolve({})} as IActor;

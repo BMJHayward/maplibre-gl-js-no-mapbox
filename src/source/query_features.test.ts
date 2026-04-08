@@ -4,7 +4,7 @@ import {
     querySourceFeatures
 } from './query_features';
 import {TileManager} from '../tile/tile_manager';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import {MercatorTransform} from '../geo/projection/mercator_transform';
 
 describe('QueryFeatures.rendered', () => {

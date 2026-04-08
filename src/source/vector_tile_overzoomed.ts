@@ -1,4 +1,4 @@
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {type VectorTileFeatureLike, type VectorTileLayerLike, type VectorTileLike, fromVectorTileJs} from '@maplibre/vt-pbf';
 import {clipGeometry} from '../symbol/clip_line';
 import type {LoadVectorTileResult} from './vector_tile_worker_source';

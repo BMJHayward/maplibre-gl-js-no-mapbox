@@ -1,4 +1,4 @@
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 
 export function indexTouches(touches: Touch[], points: Point[]) {
     if (touches.length !== points.length) throw new Error(`The number of touches and points are not equal - touches ${touches.length}, points ${points.length}`);

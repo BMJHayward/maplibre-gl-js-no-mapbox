@@ -19,7 +19,7 @@ import {TwoFingersTouchZoomRotateHandler} from './handler/shim/two_fingers_touch
 import {CooperativeGesturesHandler} from './handler/cooperative_gestures';
 import {extend, isPointableEvent, isTouchableEvent, isTouchableOrPointableType} from '../util/util';
 import {browser} from '../util/browser';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {type MapControlsDeltas} from '../geo/projection/camera_helper';
 import type {LngLat} from '../geo/lng_lat';
 import type {ITransform} from '../geo/transform_interface';

@@ -1,7 +1,7 @@
 import {now} from '../util/time_control';
 import type {Map} from './map';
 import {bezier, clamp, extend, evaluateZoomSnap} from '../util/util';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import type {DragPanOptions} from './handler/shim/drag_pan';
 import {type EaseToOptions} from './camera';
 

@@ -5,7 +5,7 @@ import {ErrorEvent, Event, Evented} from '../util/evented';
 import {TileCache} from './tile_cache';
 import {MercatorCoordinate} from '../geo/mercator_coordinate';
 import {EXTENT} from '../data/extent';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import {now} from '../util/time_control';
 import {OverscaledTileID} from './tile_id';
 import {SourceFeatureState} from '../source/source_state';

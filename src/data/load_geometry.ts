@@ -2,7 +2,7 @@ import {warnOnce, clamp} from '../util/util';
 
 import {EXTENT} from './extent';
 
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import type {VectorTileFeatureLike} from '@maplibre/vt-pbf';
 
 // These bounds define the minimum and maximum supported coordinate values.

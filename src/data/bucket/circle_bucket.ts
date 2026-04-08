@@ -23,7 +23,7 @@ import type {HeatmapStyleLayer} from '../../style/style_layer/heatmap_style_laye
 import type {Context} from '../../webgl/context';
 import type {IndexBuffer} from '../../webgl/index_buffer';
 import type {VertexBuffer} from '../../webgl/vertex_buffer';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import type {FeatureStates} from '../../source/source_state';
 import type {ImagePosition} from '../../render/image_atlas';
 import {type CircleGranularity} from '../../render/subdivision_granularity_settings';

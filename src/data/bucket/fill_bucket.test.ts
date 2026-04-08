@@ -1,6 +1,6 @@
 import {test, expect, describe, beforeAll} from 'vitest';
 import {type CreateBucketParameters, createPopulateOptions, getFeaturesFromLayer, loadVectorTile} from '../../../test/unit/lib/tile';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {SegmentVector} from '../segment';
 import {FillBucket} from './fill_bucket';
 import {FillStyleLayer} from '../../style/style_layer/fill_style_layer';

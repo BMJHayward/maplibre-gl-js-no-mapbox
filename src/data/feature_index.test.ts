@@ -6,7 +6,7 @@ import {type Feature, fromVectorTileJs, GeoJSONWrapper, type VectorTileFeatureLi
 import {MercatorTransform} from '../geo/projection/mercator_transform';
 import {OverscaledTileID} from '../tile/tile_id';
 import {CircleStyleLayer} from '../style/style_layer/circle_style_layer';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import type {LayerSpecification} from '@maplibre/maplibre-gl-style-spec';
 import type {EvaluationParameters} from '../style/evaluation_parameters';
 

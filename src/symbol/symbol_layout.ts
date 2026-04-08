@@ -27,7 +27,7 @@ import type {ImagePosition} from '../render/image_atlas';
 import type {GlyphPosition} from '../render/glyph_atlas';
 import type {PossiblyEvaluatedPropertyValue} from '../style/properties';
 
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import murmur3 from 'murmurhash-js';
 import {getIconPadding, type SymbolPadding} from '../style/style_layer/symbol_style_layer';
 import {type VariableAnchorOffsetCollection, classifyRings} from '@maplibre/maplibre-gl-style-spec';

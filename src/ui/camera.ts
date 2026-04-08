@@ -4,7 +4,7 @@ import {browser} from '../util/browser';
 import {now} from '../util/time_control';
 import {LngLat} from '../geo/lng_lat';
 import {LngLatBounds} from '../geo/lng_lat_bounds';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {Event, Evented} from '../util/evented';
 import {MercatorCoordinate} from '../geo/mercator_coordinate';
 

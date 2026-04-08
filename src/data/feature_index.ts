@@ -1,4 +1,4 @@
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import {loadGeometry} from './load_geometry';
 import {toEvaluationFeature} from './evaluation_feature';
 import {EXTENT} from './extent';
@@ -24,7 +24,7 @@ import type {StyleLayer} from '../style/style_layer';
 import type {FeatureFilter, FeatureState, FilterSpecification, PromoteIdSpecification} from '@maplibre/maplibre-gl-style-spec';
 import type {IReadonlyTransform} from '../geo/transform_interface';
 import {type VectorTileFeatureLike, type VectorTileLayerLike, GEOJSON_TILE_LAYER_NAME} from '@maplibre/vt-pbf';
-import {VectorTile} from '@mapbox/vector-tile';
+import {VectorTile} from '@maplibre/vector-tile';
 
 export {GEOJSON_TILE_LAYER_NAME};
 

@@ -8,7 +8,7 @@ import {CullFaceMode} from '../cull_face_mode';
 import {rasterUniformValues} from '../program/raster_program';
 import {EXTENT} from '../../data/extent';
 import {FadingDirections} from '../../tile/tile';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 
 import type {Painter, RenderOptions} from '../../render/painter';
 import type {TileManager} from '../../tile/tile_manager';

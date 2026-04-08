@@ -1,6 +1,6 @@
 import {describe, test, expect} from 'vitest';
 import {mergeLines} from './merge_lines';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 
 function makeFeatures(lines) {
     const features = [];

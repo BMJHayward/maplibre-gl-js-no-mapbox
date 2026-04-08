@@ -2,7 +2,7 @@ import {extend} from '../util/util';
 import {Event, Evented} from '../util/evented';
 import {DOM} from '../util/dom';
 import {LngLat} from '../geo/lng_lat';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {smartWrap} from '../util/smart_wrap';
 import {anchorTranslate, applyAnchorClass} from './anchor';
 

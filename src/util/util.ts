@@ -1,5 +1,5 @@
-import Point from '@mapbox/point-geometry';
-import UnitBezier from '@mapbox/unitbezier';
+import Point from '@maplibre/point-geometry';
+import UnitBezier from '@maplibre/unitbezier';
 import {isOffscreenCanvasDistorted} from './offscreen_canvas_distorted';
 import type {Size} from './image';
 import type {WorkerGlobalScopeInterface} from './web_worker';

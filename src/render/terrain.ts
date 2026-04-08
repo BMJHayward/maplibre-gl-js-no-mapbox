@@ -14,7 +14,7 @@ import {Mesh} from './mesh';
 import {isInBoundsForZoomLngLat} from '../util/world_bounds';
 import {NORTH_POLE_Y, SOUTH_POLE_Y} from './subdivision';
 import {coveringTiles} from '../geo/projection/covering_tiles';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import type {Tile} from '../tile/tile';
 import type {Framebuffer} from '../webgl/framebuffer';
 import type {TileManager} from '../tile/tile_manager';

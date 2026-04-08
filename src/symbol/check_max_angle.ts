@@ -1,4 +1,4 @@
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import type {Anchor} from './anchor';
 
 /**

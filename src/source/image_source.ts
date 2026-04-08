@@ -14,7 +14,7 @@ import type {
     ImageSourceSpecification,
     VideoSourceSpecification
 } from '@maplibre/maplibre-gl-style-spec';
-import type Point from '@mapbox/point-geometry';
+import type Point from '@maplibre/point-geometry';
 import {MAX_TILE_ZOOM} from '../util/util';
 import {Bounds} from '../geo/bounds';
 import {isAbortError} from '../util/abort_error';

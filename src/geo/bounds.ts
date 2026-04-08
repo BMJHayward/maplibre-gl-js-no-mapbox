@@ -1,4 +1,4 @@
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {type Point2D} from '@maplibre/maplibre-gl-style-spec';
 
 export interface ReadOnlyBounds {

@@ -1,6 +1,6 @@
 import {describe, test, expect} from 'vitest';
 import {Bounds} from './bounds';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 
 function bounds(minX: number, minY: number, maxX: number, maxY: number): Bounds {
     return Bounds.fromPoints([

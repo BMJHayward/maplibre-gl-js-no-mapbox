@@ -1,4 +1,4 @@
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {EXTENT} from '../data/extent';
 import {type CanonicalTileID} from '../tile/tile_id';
 import earcut from 'earcut';

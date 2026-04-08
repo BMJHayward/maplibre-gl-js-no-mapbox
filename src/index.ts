@@ -13,7 +13,7 @@ import {type Alignment, Marker, type MarkerOptions} from './ui/marker';
 import {type AddLayerObject, type FeatureIdentifier, Style, type StyleOptions, type StyleSetterOptions, type StyleSwapOptions, type TransformStyleFunction} from './style/style';
 import {LngLat, type LngLatLike} from './geo/lng_lat';
 import {LngLatBounds, type LngLatBoundsLike} from './geo/lng_lat_bounds';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {MercatorCoordinate} from './geo/mercator_coordinate';
 import {Evented, type ErrorEvent, Event, type Listener} from './util/evented';
 import {type AddProtocolAction, config} from './util/config';

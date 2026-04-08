@@ -2,7 +2,7 @@ import {describe, beforeEach, test, expect, vi} from 'vitest';
 import {createMap as globalCreateMap, beforeMapTest} from '../util/test/util';
 import {Popup, type Offset} from './popup';
 import {LngLat} from '../geo/lng_lat';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import simulate from '../../test/unit/lib/simulate_interaction';
 import {type PositionAnchor} from './anchor';
 

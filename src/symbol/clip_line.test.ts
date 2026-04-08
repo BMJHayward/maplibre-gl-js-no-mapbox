@@ -1,5 +1,5 @@
 import {describe, test, expect} from 'vitest';
-import Point from '@mapbox/point-geometry';
+import Point from '@maplibre/point-geometry';
 import {clipGeometry, clipLine} from './clip_line';
 
 describe('clipLines', () => {
